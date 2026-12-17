@@ -15,6 +15,9 @@ signals (ADS-B), airport weather reports and open satellite data.
 - **Self-calibration:** each camera's orientation is fitted from the sun and from known aircraft
   positions, to a median pointing error of about 0.5°.
 - **Two-station stereo:** cloud height from two cameras 1.4 km apart, checked against airport reports.
+- **Relay tracking:** both whole-sky views side by side following one aircraft; a hub matches the two
+  stations' tracks, triangulates them, and carries the range onto the part only one camera saw, checked
+  against ADS-B (which the hub never uses).
 - **Accuracy, measured:** detection rate of each method on one full day (9% of high-altitude passes above 30° for
   image-only contrail segmentation, 89% with the ADS-B-guided search, at 0.5% false alarms on control
   paths), what each extra data source adds, and aircraft altitude from two-station stereo against ADS-B
@@ -28,7 +31,7 @@ signals (ADS-B), airport weather reports and open satellite data.
 ## About this repository
 
 This repository contains only the demonstration page and its media. All images, videos and numbers come
-from the stations in November 2026. Station locations are deliberately not shown: ground and buildings
+from the stations in November and December 2026. Station locations are deliberately not shown: ground and buildings
 are masked out of the images and all 3D coordinates are relative to the stations.
 
 Satellite products: EUMETSAT (Meteosat Cloud Top Height, MTG FCI imagery) via the EUMETView service.

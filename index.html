@@ -431,6 +431,19 @@ document.addEventListener("DOMContentLoaded", () => {
       <figcaption><b>Checked against airports.</b> Stereo cloud height every 5 minutes (blue dots) follows the cloud bases reported by four nearby airports, including the drop to 1.5&thinsp;km around noon. 9 Nov 2026.</figcaption>
     </figure>
   </div>
+  <div class="subhead">
+    <h3>Relay tracking: one aircraft, handed from one camera to two</h3>
+    <p class="lede">Each station tracks on its own and sends only lines of sight. A hub on the cloud side decides which tracks are the same aircraft, triangulates them, and keeps the 3D track going when only one camera can see it.</p>
+  </div>
+  <figure>
+      <video class="wide" src="media/relay_tracking.mp4" poster="media/relay_tracking_poster.jpg" autoplay muted loop playsinline controls aria-label="Both stations' whole-sky views side by side following one cruising aircraft, with the hub's 3D track seen from above and its height compared with ADS-B"></video>
+      <figcaption><b>Two skies, one track.</b> Both whole-sky views side by side, ground masked. For its first minute only station 1 follows the aircraft: a direction, but no range. When station 2 picks it up, the hub triangulates it (solid blue) and carries that range back onto station 1's earlier track (dotted). Amber circles are ADS-B, drawn only to check the result: the hub never uses it. 16 Dec 2026, about 6× real time.</figcaption>
+  </figure>
+  <div class="numbers">
+    <div class="num"><b>within 140&thinsp;m</b><span>height of station 1's one-camera minute, once station 2 supplied the range (ADS-B: 10.3&thinsp;km)</span></div>
+    <div class="num"><b>within 260&thinsp;m</b><span>height from the two cameras over the first four fixes after station 2 joined</span></div>
+    <div class="num"><b>+2.1&thinsp;km</b><span>height error by the end: the aircraft lines up with the two stations, 1.4&thinsp;km apart, and their lines of sight turn almost parallel</span></div>
+  </div>
 </section>
 
 <section id="accuracy">
@@ -606,7 +619,7 @@ document.addEventListener("DOMContentLoaded", () => {
   </div>
 </section>
 
-<footer>All images, videos and numbers come from the two stations in November 2026. Station locations are deliberately not shown. Colours corrected for a camera without an infrared filter.</footer>
+<footer>All images, videos and numbers come from the two stations in November and December 2026. Station locations are deliberately not shown. Colours corrected for a camera without an infrared filter.</footer>
 </div>
 
 </html>
